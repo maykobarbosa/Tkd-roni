@@ -1,5 +1,5 @@
 /* Chagi Flex — service worker: funciona offline depois da primeira visita */
-const VERSION = 'chagiflex-v1';
+const VERSION = 'chagiflex-v2';
 const SHELL = [
   '/',
   '/manifest.webmanifest',

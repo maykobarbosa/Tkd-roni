@@ -1,6 +1,6 @@
 # Chagi Flex
 
-App web mobile (PWA) de flexibilidade para taekwondo: teste inicial, trilha de 12 semanas, timer guiado com figura animada, faixas/XP e medidas.
+App web mobile (PWA) de flexibilidade para taekwondo: teste inicial, trilha de 12 semanas, timer guiado com voz e figura animada, programas extras, faixas/XP, medidas e backup por código.
 
 - 100% estático: `index.html` + `manifest.webmanifest` + `sw.js` + `icons/`. Não precisa de build.
 - Os dados ficam no aparelho (`localStorage`).
